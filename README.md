@@ -2,7 +2,7 @@
 
 My solution to the Kaggle competition [Playground Series S6E11](https://www.kaggle.com/competitions/playground-series-s6e11): binary classification of whether a card transaction is fraudulent (`is_fraud`). The evaluation metric is ROC AUC.
 
-**Result: top 35% on the private leaderboard (out of ~3,500 teams).**
+**Result: top 35% on the private leaderboard (out of ~4,000 teams).**
 
 ## Data
 
